@@ -1,0 +1,54 @@
+# Natton Digital
+
+AI growth, marketing, automation, CRM, and conversational AI solutions.
+
+## Main Pages
+- Home: https://nattondigital.com/
+- Services: https://nattondigital.com/services
+- About: https://nattondigital.com/about
+- Products: https://nattondigital.com/products
+- Solutions: https://nattondigital.com/solutions
+- Industries: https://nattondigital.com/industries
+- Contact: https://nattondigital.com/contact
+
+## Digital Marketing Services
+- Website Design & Development: https://nattondigital.com/services/website-development
+- Search Engine Optimization: https://nattondigital.com/services/seo-services
+- Google Business Profile: https://nattondigital.com/services/google-business-profile
+- PPC & Google Ads Management: https://nattondigital.com/services/ppc-google-ads
+- Social Media Marketing: https://nattondigital.com/services/social-media-marketing
+- Meta Ads: https://nattondigital.com/services/meta-ads
+- Content Marketing & Blogging: https://nattondigital.com/services/content-marketing
+- AEO & AI Search Optimization: https://nattondigital.com/services/aeo-ai-search
+- Graphic Design & Branding: https://nattondigital.com/services/graphic-design-branding
+- Email Marketing & Automation: https://nattondigital.com/services/email-marketing
+- E-commerce Website Development: https://nattondigital.com/services/ecommerce-development
+- Analytics & Conversion Rate Optimization: https://nattondigital.com/services/analytics-cro
+
+## Products & Platforms
+- AI Marketing SaaS: https://nattondigital.com/products/ai-marketing-saas
+- CRM & AI Automation SaaS: https://nattondigital.com/products/crm-ai-automation
+- Conversational AI: https://nattondigital.com/products/conversational-ai
+- WhatsApp Automation: https://nattondigital.com/products/whatsapp-automation
+- AI Calling Agents: https://nattondigital.com/products/ai-calling-agents
+- Cloud Telephony: https://nattondigital.com/products/cloud-telephony
+- RCS Messaging: https://nattondigital.com/products/rcs-messaging
+- AI Agents & Automation: https://nattondigital.com/products/ai-agents
+
+## Solutions
+- GrowthOS: https://nattondigital.com/solutions/growth-os
+- BusinessOS: https://nattondigital.com/solutions/business-os
+- AgenticOS: https://nattondigital.com/solutions/agentic-os
+- AI Marketing Platforms: https://nattondigital.com/solutions/ai-marketing-platform
+
+## Resources
+- Blog: https://nattondigital.com/blog
+- Resources: https://nattondigital.com/resources
+- Free Tools: https://nattondigital.com/free-tools
+- AI Readiness Assessment: https://nattondigital.com/ai-readiness-assessment
+- ROI Calculator: https://nattondigital.com/roi-calculator
+- Sitemap: https://nattondigital.com/sitemap.xml
+
+## Legal
+- Privacy Policy: https://nattondigital.com/privacy-policy
+- Terms of Platform: https://nattondigital.com/terms-of-platform

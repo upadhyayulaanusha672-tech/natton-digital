@@ -1,0 +1,1912 @@
+/* Responsive viewport safeguards — preserves original desktop design & all content verbatim */
+
+html,
+body {
+  max-width: 100%;
+  overflow-x: clip;
+}
+
+#root,
+.home-site,
+.page-shell,
+.nd-admin {
+  max-width: 100%;
+  min-width: 0;
+  overflow-x: clip;
+}
+
+.home-site section,
+.page-shell section,
+.home-site footer {
+  max-width: 100%;
+  overflow-x: clip;
+}
+
+.home-site img,
+.page-shell img,
+.nd-admin img {
+  max-width: 100%;
+}
+
+/* Prevent oversized decorative pseudo-elements from widening narrow viewports */
+:where(.reference-homepage) .review-platforms:before,
+:where(.reference-homepage) .home-site :is(.faq-section, .nh-faq, .service-section-faqs, .ex-faq, .crm-faq-section):after {
+  max-width: 100%;
+}
+
+/* Header & Navigation: switch cleanly to compact drawer before nav items crowd on split-pane / tablet widths */
+@media (max-width: 1180px) {
+  :where(.reference-homepage) .home-site .nh-header-inner {
+    width: calc(100% - 32px);
+    gap: 14px;
+    height: 78px;
+  }
+
+  :where(.reference-homepage) .home-site .nh-logo img {
+    width: clamp(132px, 32vw, 172px);
+    height: auto;
+  }
+
+  :where(.reference-homepage) .home-site .nh-desktop-nav {
+    display: none !important;
+  }
+
+  :where(.reference-homepage) .home-site .nh-header-actions {
+    margin-left: auto;
+    gap: 12px;
+  }
+
+  :where(.reference-homepage) .home-site .nh-mobile-menu {
+    display: block !important;
+  }
+
+  :where(.reference-homepage) .home-site .nh-mobile-menu > summary {
+    list-style: none;
+    cursor: pointer;
+    display: grid;
+    place-items: center;
+    width: 36px;
+    height: 40px;
+    color: var(--nd-heading);
+  }
+
+  :where(.reference-homepage) .home-site .nh-mobile-menu > summary::-webkit-details-marker {
+    display: none;
+  }
+
+  :where(.reference-homepage) .home-site .nh-mobile-menu > nav {
+    position: fixed;
+    top: 78px;
+    left: 12px;
+    right: 12px;
+    max-width: calc(100vw - 24px);
+    max-height: calc(100dvh - 96px);
+    overflow-y: auto;
+    background: var(--nd-canvas-alt);
+    border: 1px solid var(--nd-divider);
+    border-radius: 15px;
+    padding: 14px 18px;
+    z-index: 200;
+    box-shadow: 0 25px 65px color-mix(in srgb, var(--nd-shadow) 20%, transparent);
+  }
+
+  :where(.reference-homepage) .home-site .nh-mobile-menu > nav > .nh-nav-group {
+    border-bottom: 1px solid var(--nd-divider);
+  }
+
+  :where(.reference-homepage) .home-site .nh-mobile-menu > nav > .nh-nav-group > summary {
+    padding: 15px 3px;
+    justify-content: space-between;
+    font-size: 14px;
+  }
+
+  :where(.reference-homepage) .home-site .nh-mobile-menu > nav > .nh-nav-group > .nh-nav-panel {
+    position: static;
+    box-shadow: none;
+    width: 100%;
+    max-height: none;
+    border: 0;
+    padding: 0 0 12px;
+  }
+
+  :where(.reference-homepage) .home-site .nh-mobile-menu > nav > a {
+    display: block;
+    padding: 15px 3px;
+    font-size: 14px;
+  }
+}
+
+/* Hero headline wrapping on split-pane, tablet, and mobile viewports */
+@media (max-width: 1100px) {
+  :where(.reference-homepage) .nh-growth-hero .hero-subtitle > span {
+    white-space: normal !important;
+  }
+
+  :where(.reference-homepage) .home-site .nh-growth-hero .hero-text-section {
+    width: min(100%, 660px);
+  }
+}
+
+/* Tablet & split-pane preview responsiveness (<= 900px) */
+@media (max-width: 900px) {
+  :where(.reference-homepage) .home-site .nh-container,
+  :where(.reference-homepage) .home-refresh .nh-container,
+  :where(.reference-homepage) .review-tools > .container {
+    width: calc(100% - 36px) !important;
+    --natton-query1-content-width: calc(100% - 36px);
+  }
+
+  :where(.reference-homepage) .home-site .nh-about .nh-about-grid,
+  :where(.reference-homepage) .home-refresh .nh-about-grid,
+  :where(.reference-homepage) .home-site .nh-about-grid {
+    grid-template-columns: 1fr !important;
+    gap: 28px;
+  }
+
+  :where(.reference-homepage) .home-refresh .nh-way-grid,
+  :where(.reference-homepage) .home-refresh .nh-way-marketing,
+  :where(.reference-homepage) .home-refresh .nh-way-automation,
+  :where(.reference-homepage) .home-refresh .nh-process-grid,
+  :where(.reference-homepage) .home-refresh .nh-software-groups,
+  :where(.reference-homepage) .home-site .nh-faq-grid,
+  :where(.reference-homepage) .review-platforms-inner {
+    grid-template-columns: 1fr !important;
+  }
+
+  :where(.reference-homepage) .home-refresh .nh-way-marketing,
+  :where(.reference-homepage) .home-refresh .nh-way-automation {
+    display: grid;
+    grid-column: auto;
+  }
+
+  /* Admin Console split-pane & tablet responsiveness */
+  .nd-admin .nd-login {
+    grid-template-columns: 1fr !important;
+  }
+
+  .nd-admin .nd-login-brand {
+    padding: 28px 24px !important;
+  }
+
+  .nd-admin .nd-login-brand > div {
+    margin: 28px 0 16px !important;
+  }
+
+  .nd-admin .nd-login-brand .nd-brand-logo {
+    width: min(240px, 65vw) !important;
+    height: auto;
+  }
+
+  .nd-admin .nd-login-main {
+    padding: 28px 18px !important;
+  }
+
+  .nd-admin .nd-sidebar {
+    transform: translate(-100%);
+    width: 254px;
+    transition: transform 0.2s ease;
+    z-index: 80;
+  }
+
+  .nd-admin .nd-sidebar.is-open {
+    transform: translate(0);
+  }
+
+  .nd-admin .nd-main {
+    margin-left: 0 !important;
+    min-width: 0;
+  }
+
+  .nd-admin .nd-mobile-toggle {
+    display: inline-flex !important;
+  }
+
+  .nd-admin .nd-sidebar-scrim {
+    position: fixed;
+    inset: 0;
+    background: #111d3a85;
+    z-index: 75;
+    border: 0;
+    border-radius: 0;
+  }
+
+  .nd-admin .nd-workspace {
+    padding: 20px 16px !important;
+  }
+
+  .nd-admin .nd-stats {
+    grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)) !important;
+  }
+
+  .nd-admin .nd-dashboard-grid,
+  .nd-admin .nd-report-grid,
+  .nd-admin .nd-form-grid {
+    grid-template-columns: 1fr !important;
+  }
+}
+
+/* Mobile & narrow preview pane responsiveness (<= 680px) */
+@media (max-width: 680px) {
+  :where(.reference-homepage) .home-site .nh-container,
+  :where(.reference-homepage) .home-refresh .nh-container,
+  :where(.reference-homepage) .review-tools > .container {
+    width: calc(100% - 28px) !important;
+    --natton-query1-content-width: calc(100% - 28px);
+  }
+
+  :where(.reference-homepage) .home-site .nh-header-contact {
+    display: none;
+  }
+
+  :where(.reference-homepage) .home-refresh .nh-outcome-lane,
+  :where(.reference-homepage) .home-refresh .nx-pipeline-columns,
+  :where(.reference-homepage) .home-refresh .nh-reason-grid,
+  :where(.reference-homepage) .home-refresh .nh-industry-grid,
+  :where(.reference-homepage) .home-site .review-platform-cards,
+  :where(.reference-homepage) .review-platform-cards,
+  :where(.reference-homepage) .home-refresh .nh-process-tabs,
+  :where(.reference-homepage) .home-site .nh-process-tabs,
+  :where(.reference-homepage) .home-refresh .nh-offering-list,
+  :where(.reference-homepage) .home-refresh .nx-campaign,
+  :where(.reference-homepage) .home-refresh .nx-review-metrics,
+  :where(.reference-homepage) .home-refresh .nh-faq-grid > div:first-child {
+    grid-template-columns: 1fr !important;
+  }
+
+  :where(.reference-homepage) .home-site .nh-client-logos {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 12px;
+  }
+
+  :where(.reference-homepage) .home-site .nh-section-heading h2,
+  :where(.reference-homepage) .home-refresh h2 {
+    font-size: clamp(26px, 7.2vw, 34px) !important;
+    line-height: 1.18;
+    overflow-wrap: break-word;
+  }
+
+  :where(.reference-homepage) .nh-growth-hero .hero-subtitle {
+    font-size: clamp(1.5rem, 6.5vw, 2.25rem) !important;
+    line-height: 1.18;
+  }
+
+  :where(.reference-homepage) .page-shell :is(
+    .service-benefit-cards,
+    .service-items-metrics,
+    .service-benefits-layout > div:first-child,
+    .needs-grid,
+    .review-sample-metrics,
+    .review-creative,
+    .package-selection-row,
+    .package-reading-guide,
+    .business-flow-channels,
+    .business-flow-routes,
+    .business-flow-result,
+    .directory-grid,
+    .related-grid,
+    .service-directory-grid
+  ) {
+    grid-template-columns: 1fr !important;
+  }
+
+  .nd-admin .nd-table-scroll {
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .nd-admin .nd-topbar {
+    gap: 8px;
+    padding: 0 12px;
+  }
+
+  .nd-admin .nd-date-range {
+    flex-wrap: wrap;
+  }
+}
+
+/* ==========================================================================
+   Footer responsiveness across desktop, split-pane/tablet, and mobile devices
+   ========================================================================== */
+.home-site .nh-footer,
+.home-site .nh-footer * {
+  box-sizing: border-box;
+}
+
+.home-site .nh-footer .nh-footer-grid > div {
+  min-width: 0;
+  overflow-wrap: break-word;
+}
+
+.home-site .nh-footer .nh-footer-bottom {
+  flex-wrap: wrap;
+}
+
+/* Split-pane preview, tablet & narrow laptop (<= 1100px):
+   Replaces the broken 4-col (1021-1100px) and 3-col+flex-last-child (761-1020px) rules
+   with a clean full-width brand header + symmetrical 2x2 link columns. */
+@media (max-width: 1100px) {
+  .reference-homepage .home-site .nh-footer .nh-container,
+  .home-site .nh-footer .nh-container {
+    width: calc(100% - 40px) !important;
+    max-width: 100% !important;
+  }
+
+  .reference-homepage .home-site .nh-footer .nh-closing,
+  .home-site .nh-footer .nh-closing {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: flex-start !important;
+    justify-content: flex-start !important;
+    gap: 20px !important;
+    padding: 32px 28px !important;
+    margin-top: 20px !important;
+  }
+
+  .reference-homepage .home-site .nh-footer .nh-closing > div,
+  .home-site .nh-footer .nh-closing > div {
+    width: 100%;
+    min-width: 0;
+  }
+
+  .reference-homepage .home-site .nh-footer .nh-closing h2,
+  .home-site .nh-footer .nh-closing h2 {
+    font-size: clamp(26px, 4vw, 38px) !important;
+    line-height: 1.15 !important;
+    margin: 14px 0 12px !important;
+    max-width: 100% !important;
+  }
+
+  .reference-homepage .home-site .nh-footer .nh-closing p,
+  .home-site .nh-footer .nh-closing p {
+    font-size: 14px !important;
+    line-height: 1.65 !important;
+    margin-top: 10px !important;
+    max-width: 640px !important;
+  }
+
+  .reference-homepage .home-site .nh-footer .nh-closing > .nh-button,
+  .home-site .nh-footer .nh-closing > .nh-button {
+    margin-top: 4px !important;
+    align-self: flex-start !important;
+    max-width: 100% !important;
+    white-space: normal !important;
+  }
+
+  .reference-homepage .home-site .nh-footer .nh-footer-grid,
+  .home-site .nh-footer .nh-footer-grid {
+    display: grid !important;
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 32px 28px !important;
+    padding: 40px 0 36px !important;
+  }
+
+  .reference-homepage .home-site .nh-footer .nh-footer-brand,
+  .home-site .nh-footer .nh-footer-brand {
+    grid-column: 1 / -1 !important;
+    padding-bottom: 24px !important;
+    border-bottom: 1px solid var(--nd-divider);
+  }
+
+  .reference-homepage .home-site .nh-footer .nh-footer-brand > p,
+  .home-site .nh-footer .nh-footer-brand > p {
+    max-width: 560px !important;
+    font-size: 13px !important;
+    line-height: 1.7 !important;
+    margin: 14px 0 !important;
+  }
+
+  .reference-homepage .home-site .nh-footer .nh-footer-brand > a:not(:first-child),
+  .home-site .nh-footer .nh-footer-brand > a:not(:first-child) {
+    font-size: 13px !important;
+    line-height: 1.7 !important;
+    margin-top: 8px !important;
+    max-width: 100%;
+    overflow-wrap: anywhere;
+  }
+
+  .reference-homepage .home-site .nh-footer .nh-footer-grid > div:last-child,
+  .home-site .nh-footer .nh-footer-grid > div:last-child {
+    grid-column: auto !important;
+    display: block !important;
+  }
+
+  .reference-homepage .home-site .nh-footer .nh-footer-grid > div > h3,
+  .reference-homepage .home-site .nh-footer .nh-footer-grid > div:last-child > h3,
+  .home-site .nh-footer .nh-footer-grid > div > h3 {
+    width: auto !important;
+    font-size: 12px !important;
+    letter-spacing: 0.04em;
+    margin: 0 0 14px !important;
+  }
+
+  .reference-homepage .home-site .nh-footer .nh-footer-grid > div:not(:first-child) > a,
+  .reference-homepage .home-site .nh-footer .nh-footer-grid > div:last-child > a,
+  .home-site .nh-footer .nh-footer-grid > div:not(:first-child) > a {
+    display: block !important;
+    font-size: 13px !important;
+    line-height: 1.55 !important;
+    margin-bottom: 10px !important;
+    overflow-wrap: break-word;
+  }
+
+  .reference-homepage .home-site .nh-footer .nh-footer-bottom,
+  .home-site .nh-footer .nh-footer-bottom {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: flex-start !important;
+    justify-content: flex-start !important;
+    gap: 12px !important;
+    padding: 20px 0 24px !important;
+    font-size: 12px !important;
+    line-height: 1.6 !important;
+  }
+
+  .reference-homepage .home-site .nh-footer .nh-footer-bottom > span,
+  .home-site .nh-footer .nh-footer-bottom > span {
+    font-size: 12px !important;
+    line-height: 1.6 !important;
+  }
+
+  .reference-homepage .home-site .nh-footer .nh-footer-legal,
+  .home-site .nh-footer .nh-footer-legal {
+    display: flex !important;
+    flex-wrap: wrap !important;
+    gap: 10px 18px !important;
+    font-size: 12px !important;
+  }
+}
+
+/* Mobile viewports (<= 680px) */
+@media (max-width: 680px) {
+  .reference-homepage .home-site .nh-footer,
+  .home-site .nh-footer {
+    padding-block: 28px 24px !important;
+  }
+
+  .reference-homepage .home-site .nh-footer .nh-container,
+  .home-site .nh-footer .nh-container {
+    width: calc(100% - 28px) !important;
+  }
+
+  .reference-homepage .home-site .nh-footer .nh-closing,
+  .home-site .nh-footer .nh-closing {
+    padding: 24px 20px !important;
+    gap: 16px !important;
+    margin-top: 12px !important;
+  }
+
+  .reference-homepage .home-site .nh-footer .nh-closing h2,
+  .home-site .nh-footer .nh-closing h2 {
+    font-size: clamp(23px, 6.4vw, 32px) !important;
+    line-height: 1.18 !important;
+    margin: 12px 0 10px !important;
+  }
+
+  .reference-homepage .home-site .nh-footer .nh-closing p,
+  .home-site .nh-footer .nh-closing p {
+    font-size: 13px !important;
+    line-height: 1.6 !important;
+  }
+
+  .reference-homepage .home-site .nh-footer .nh-closing > .nh-button,
+  .home-site .nh-footer .nh-closing > .nh-button {
+    width: 100% !important;
+    justify-content: space-between !important;
+    min-height: 46px !important;
+    padding-inline: 18px !important;
+    font-size: 13px !important;
+  }
+
+  .reference-homepage .home-site .nh-footer .nh-footer-grid,
+  .home-site .nh-footer .nh-footer-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 26px 20px !important;
+    padding: 32px 0 28px !important;
+  }
+
+  .reference-homepage .home-site .nh-footer .nh-footer-brand img,
+  .home-site .nh-footer .nh-footer-brand img {
+    width: min(170px, 55vw) !important;
+    height: auto !important;
+    box-sizing: border-box !important;
+  }
+
+  .reference-homepage .home-site .nh-footer .nh-footer-social,
+  .home-site .nh-footer .nh-footer-social {
+    margin-top: 14px !important;
+    gap: 10px !important;
+  }
+}
+
+/* Narrow mobile phones (<= 480px): single-column stack so no link wraps awkwardly */
+@media (max-width: 480px) {
+  .reference-homepage .home-site .nh-footer .nh-footer-grid,
+  .home-site .nh-footer .nh-footer-grid {
+    grid-template-columns: 1fr !important;
+    gap: 24px !important;
+    padding: 28px 0 24px !important;
+  }
+
+  .reference-homepage .home-site .nh-footer .nh-footer-brand,
+  .home-site .nh-footer .nh-footer-brand {
+    grid-column: auto !important;
+    padding-bottom: 20px !important;
+  }
+
+  .reference-homepage .home-site .nh-footer .nh-footer-grid > div > h3,
+  .home-site .nh-footer .nh-footer-grid > div > h3 {
+    font-size: 12px !important;
+    margin-bottom: 12px !important;
+  }
+
+  .reference-homepage .home-site .nh-footer .nh-footer-grid > div:not(:first-child) > a,
+  .home-site .nh-footer .nh-footer-grid > div:not(:first-child) > a {
+    font-size: 13px !important;
+    line-height: 1.6 !important;
+    margin-bottom: 10px !important;
+  }
+
+  .reference-homepage .home-site .nh-footer .nh-footer-bottom,
+  .reference-homepage .home-site .nh-footer .nh-footer-bottom > span,
+  .home-site .nh-footer .nh-footer-bottom,
+  .home-site .nh-footer .nh-footer-bottom > span {
+    font-size: 12px !important;
+  }
+}
+
+/* ==========================================================================
+   Top "How we can help" marquee above Hero (button background, no scrollbar,
+   automatic infinite motion, rounded cards)
+   ========================================================================== */
+@keyframes nh-top-offering-scroll {
+  0% {
+    transform: translate3d(0, 0, 0);
+  }
+  100% {
+    transform: translate3d(-100%, 0, 0);
+  }
+}
+
+.home-site .nh-top-offering-bar {
+  width: 100%;
+  background: var(--nd-button-background, #146577) !important;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.16);
+  padding: 12px 0;
+  overflow: hidden;
+  position: relative;
+  z-index: 5;
+}
+
+.home-site .nh-top-offering-bar .nh-offering-marquee {
+  width: 100%;
+  overflow: hidden;
+  -webkit-mask-image: linear-gradient(90deg, transparent 0%, #000 4%, #000 96%, transparent 100%);
+  mask-image: linear-gradient(90deg, transparent 0%, #000 4%, #000 96%, transparent 100%);
+}
+
+.reference-homepage .home-site .nh-offering-viewport,
+.home-site .nh-offering-viewport {
+  display: flex !important;
+  overflow: hidden !important;
+  scrollbar-width: none !important;
+  -ms-overflow-style: none !important;
+  padding: 0 !important;
+}
+
+.reference-homepage .home-site .nh-offering-viewport::-webkit-scrollbar,
+.home-site .nh-offering-viewport::-webkit-scrollbar {
+  display: none !important;
+  width: 0 !important;
+  height: 0 !important;
+}
+
+.reference-homepage .home-site .nh-offering-viewport ul,
+.home-site .nh-offering-viewport ul {
+  display: flex !important;
+  flex: none !important;
+  align-items: center;
+  gap: 12px !important;
+  margin: 0 !important;
+  padding: 2px 12px 2px 0 !important;
+  list-style: none !important;
+  will-change: transform;
+  animation: nh-top-offering-scroll 48s linear infinite !important;
+}
+
+.reference-homepage .home-site .nh-offering-viewport ul[aria-hidden="true"],
+.home-site .nh-offering-viewport ul[aria-hidden="true"] {
+  display: flex !important;
+}
+
+.reference-homepage .home-site .nh-top-offering-bar .nh-offering-viewport a,
+.home-site .nh-top-offering-bar .nh-offering-viewport a {
+  display: inline-flex !important;
+  align-items: center !important;
+  gap: 10px !important;
+  width: auto !important;
+  min-height: 46px !important;
+  height: auto !important;
+  padding: 9px 18px !important;
+  border-radius: 14px !important;
+  border: 1px solid rgba(255, 255, 255, 0.28) !important;
+  background: rgba(255, 255, 255, 0.12) !important;
+  color: #ffffff !important;
+  font-size: 0.875rem !important;
+  font-weight: 600 !important;
+  line-height: 1.35 !important;
+  white-space: nowrap !important;
+  text-decoration: none !important;
+  transition: background-color 0.2s ease, border-color 0.2s ease, transform 0.2s ease;
+}
+
+.reference-homepage .home-site .nh-top-offering-bar .nh-offering-viewport a:is(:hover, :focus-visible),
+.home-site .nh-top-offering-bar .nh-offering-viewport a:is(:hover, :focus-visible) {
+  background: rgba(255, 255, 255, 0.22) !important;
+  border-color: rgba(255, 255, 255, 0.6) !important;
+  color: #ffffff !important;
+}
+
+.reference-homepage .home-site .nh-top-offering-bar .nh-offering-viewport a > svg,
+.home-site .nh-top-offering-bar .nh-offering-viewport a > svg {
+  flex: 0 0 20px !important;
+  width: 20px !important;
+  height: 20px !important;
+  color: #ffffff !important;
+}
+
+.reference-homepage .home-site .nh-top-offering-bar .nh-offering-viewport a > img,
+.home-site .nh-top-offering-bar .nh-offering-viewport a > img {
+  flex: 0 0 22px !important;
+  width: 22px !important;
+  height: 22px !important;
+  background: rgba(255, 255, 255, 0.94);
+  border-radius: 6px;
+  padding: 2px;
+}
+
+/* ==========================================================================
+   Hero Layout — Left-aligned editorial layout (Screenshot 1 structure)
+   while preserving Natton Digital's exact content & background image
+   ========================================================================== */
+.reference-homepage .home-site .hero-container.nh-growth-hero,
+.home-site .hero-container.nh-growth-hero {
+  position: relative !important;
+  display: flex !important;
+  align-items: center !important;
+  min-height: clamp(500px, 74vh, 690px) !important;
+  padding: clamp(52px, 6.5vw, 96px) clamp(20px, 5vw, 72px) !important;
+  overflow: hidden !important;
+  isolation: isolate;
+}
+
+.reference-homepage .home-site .hero-container.nh-growth-hero .nh-growth-hero-image,
+.home-site .hero-container.nh-growth-hero .nh-growth-hero-image {
+  position: absolute !important;
+  inset: 0 !important;
+  width: 100% !important;
+  height: 100% !important;
+  object-fit: cover !important;
+  object-position: right center !important;
+  z-index: -2 !important;
+}
+
+.reference-homepage .home-site .hero-container.nh-growth-hero::before,
+.home-site .hero-container.nh-growth-hero::before {
+  content: "" !important;
+  position: absolute !important;
+  inset: 0 !important;
+  aspect-ratio: auto !important;
+  z-index: -1 !important;
+  background: linear-gradient(
+    90deg,
+    rgba(6, 20, 48, 0.94) 0%,
+    rgba(6, 20, 48, 0.84) 38%,
+    rgba(6, 20, 48, 0.48) 64%,
+    rgba(6, 20, 48, 0.12) 100%
+  ) !important;
+}
+
+.reference-homepage .home-site .hero-container.nh-growth-hero .hero-content,
+.home-site .hero-container.nh-growth-hero .hero-content {
+  width: 100% !important;
+  max-width: 1320px !important;
+  margin-inline: auto !important;
+  padding: 0 !important;
+  display: flex !important;
+  justify-content: flex-start !important;
+  text-align: left !important;
+}
+
+.reference-homepage .home-site .hero-container.nh-growth-hero .hero-text-section,
+.home-site .hero-container.nh-growth-hero .hero-text-section {
+  width: min(100%, 600px) !important;
+  max-width: 600px !important;
+  margin: 0 !important;
+  text-align: left !important;
+}
+
+.reference-homepage .home-site .hero-container.nh-growth-hero .hero-title-hook,
+.home-site .hero-container.nh-growth-hero .hero-title-hook {
+  display: inline-flex !important;
+  align-items: center !important;
+  gap: 8px !important;
+  margin: 0 0 22px 0 !important;
+  padding: 7px 16px !important;
+  border-radius: 999px !important;
+  background: #ffffff !important;
+  color: var(--nd-button-background, #146577) !important;
+  font-size: 12px !important;
+  font-weight: 700 !important;
+  letter-spacing: 0.06em !important;
+  line-height: 1.3 !important;
+  text-align: left !important;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.24);
+}
+
+.reference-homepage .home-site .hero-container.nh-growth-hero .hero-subtitle,
+.home-site .hero-container.nh-growth-hero .hero-subtitle {
+  margin: 0 0 22px 0 !important;
+  max-width: 100% !important;
+  text-align: left !important;
+  font-size: clamp(2.05rem, 4.1vw, 3.65rem) !important;
+  font-weight: 800 !important;
+  line-height: 1.08 !important;
+  letter-spacing: -0.025em !important;
+  color: #ffffff !important;
+}
+
+.reference-homepage .home-site .hero-container.nh-growth-hero .hero-subtitle > span,
+.home-site .hero-container.nh-growth-hero .hero-subtitle > span {
+  white-space: normal !important;
+}
+
+.reference-homepage .home-site .hero-container.nh-growth-hero .hero-description,
+.home-site .hero-container.nh-growth-hero .hero-description {
+  margin: 0 0 32px 0 !important;
+  max-width: 530px !important;
+  text-align: left !important;
+  font-size: clamp(0.96rem, 1.15vw, 1.08rem) !important;
+  line-height: 1.68 !important;
+  color: rgba(255, 255, 255, 0.88) !important;
+}
+
+.reference-homepage .home-site .hero-container.nh-growth-hero .hero-cta-group,
+.home-site .hero-container.nh-growth-hero .hero-cta-group {
+  display: flex !important;
+  flex-wrap: wrap !important;
+  align-items: center !important;
+  justify-content: flex-start !important;
+  gap: 14px !important;
+}
+
+/* Override @layer public-button-style !important rules inside the same layer */
+@layer public-button-style {
+  .natton-public-site .home-site .hero-container.nh-growth-hero .hero-cta-group :is(.btn-primary, .btn-secondary) {
+    border-radius: 10px !important;
+    min-height: 48px !important;
+    padding: 13px 24px !important;
+    font-size: 0.94rem !important;
+    font-weight: 600 !important;
+    width: auto !important;
+  }
+
+  .natton-public-site .home-site .hero-container.nh-growth-hero .hero-cta-group .btn-primary:not(:disabled) {
+    background: var(--nd-button-background, #146577) !important;
+    border: 1px solid var(--nd-button-background, #146577) !important;
+    color: #ffffff !important;
+    box-shadow: 0 10px 26px rgba(0, 0, 0, 0.28) !important;
+  }
+
+  .natton-public-site .home-site .hero-container.nh-growth-hero .hero-cta-group .btn-primary:not(:disabled):hover {
+    background: var(--nd-button-background-active, #104c5a) !important;
+    border-color: var(--nd-button-background-active, #104c5a) !important;
+  }
+
+  .natton-public-site .home-site .hero-container.nh-growth-hero .hero-cta-group .btn-secondary:not(:disabled) {
+    background: rgba(15, 28, 52, 0.52) !important;
+    border: 1px solid rgba(255, 255, 255, 0.36) !important;
+    color: #ffffff !important;
+    -webkit-backdrop-filter: blur(10px) !important;
+    backdrop-filter: blur(10px) !important;
+  }
+
+  .natton-public-site .home-site .hero-container.nh-growth-hero .hero-cta-group .btn-secondary:not(:disabled):hover {
+    background: rgba(255, 255, 255, 0.14) !important;
+    border-color: rgba(255, 255, 255, 0.64) !important;
+  }
+}
+
+@media (max-width: 760px) {
+  .reference-homepage .home-site .hero-container.nh-growth-hero,
+  .home-site .hero-container.nh-growth-hero {
+    min-height: 460px !important;
+    padding: 44px 20px !important;
+    align-items: center !important;
+  }
+
+  .reference-homepage .home-site .hero-container.nh-growth-hero::before,
+  .home-site .hero-container.nh-growth-hero::before {
+    background: linear-gradient(
+      180deg,
+      rgba(6, 20, 48, 0.82) 0%,
+      rgba(6, 20, 48, 0.88) 65%,
+      rgba(6, 20, 48, 0.94) 100%
+    ) !important;
+  }
+
+  .reference-homepage .home-site .hero-container.nh-growth-hero .hero-subtitle,
+  .home-site .hero-container.nh-growth-hero .hero-subtitle {
+    font-size: clamp(1.85rem, 7.6vw, 2.55rem) !important;
+  }
+}
+
+@layer public-button-style {
+  @media (max-width: 520px) {
+    .natton-public-site .home-site .hero-container.nh-growth-hero .hero-cta-group :is(.btn-primary, .btn-secondary) {
+      width: 100% !important;
+    }
+  }
+}
+
+/* ==========================================================================
+   Our Portfolio Section & Logos — Rounded section panel, marquee & logo cards
+   ========================================================================== */
+.reference-homepage .home-site #our-clientele.nh-clients,
+.home-site #our-clientele.nh-clients {
+  width: min(1320px, calc(100% - 48px)) !important;
+  max-width: 100% !important;
+  margin: 32px auto !important;
+  padding: clamp(32px, 4vw, 48px) clamp(20px, 3.5vw, 40px) !important;
+  border-radius: 24px !important;
+  border: 1px solid var(--nd-divider) !important;
+  overflow: hidden !important;
+  box-sizing: border-box !important;
+}
+
+.reference-homepage .home-site #our-clientele.nh-clients > .nh-container,
+.home-site #our-clientele.nh-clients > .nh-container {
+  width: 100% !important;
+  max-width: 100% !important;
+  padding: 0 !important;
+}
+
+.reference-homepage .home-site #our-clientele.nh-clients .nh-client-heading,
+.home-site #our-clientele.nh-clients .nh-client-heading {
+  width: 100% !important;
+  max-width: 100% !important;
+  margin-inline: 0 !important;
+}
+
+.reference-homepage .home-site #our-clientele.nh-clients .nh-client-marquee,
+.home-site #our-clientele.nh-clients .nh-client-marquee {
+  border-radius: 18px !important;
+  overflow: hidden !important;
+}
+
+.reference-homepage .home-site .nh-clients .nh-client-track,
+.home-site .nh-clients .nh-client-track {
+  animation-play-state: running !important;
+}
+
+/* Pause both marquees on hover/focus so every moving card & logo clicks reliably */
+.reference-homepage .home-site .nh-offering-viewport:hover ul,
+.reference-homepage .home-site .nh-offering-viewport:focus-within ul,
+.home-site .nh-offering-viewport:hover ul,
+.home-site .nh-offering-viewport:focus-within ul {
+  animation-play-state: paused !important;
+}
+
+.reference-homepage .home-site .nh-clients .nh-client-marquee:hover .nh-client-track,
+.reference-homepage .home-site .nh-clients .nh-client-marquee:focus-within .nh-client-track,
+.home-site .nh-clients .nh-client-marquee:hover .nh-client-track,
+.home-site .nh-clients .nh-client-marquee:focus-within .nh-client-track {
+  animation-play-state: paused !important;
+}
+
+.reference-homepage .home-site .nh-client-group > li,
+.home-site .nh-client-group > li {
+  border-radius: 18px !important;
+  overflow: hidden !important;
+  border: 1px solid var(--nd-divider);
+}
+
+.reference-homepage .home-site .nh-client-group > li > a,
+.home-site .nh-client-group > li > a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 100%;
+  border-radius: 16px !important;
+  cursor: pointer;
+}
+
+.reference-homepage .home-site .nh-client-group img,
+.home-site .nh-client-group img {
+  border-radius: 10px !important;
+}
+
+@media (max-width: 680px) {
+  .reference-homepage .home-site #our-clientele.nh-clients,
+  .home-site #our-clientele.nh-clients {
+    width: calc(100% - 28px) !important;
+    margin: 24px auto !important;
+    padding: 28px 16px !important;
+    border-radius: 18px !important;
+  }
+
+  .reference-homepage .home-site #our-clientele.nh-clients .nh-client-marquee,
+  .home-site #our-clientele.nh-clients .nh-client-marquee {
+    border-radius: 14px !important;
+  }
+}
+
+/* ==========================================================================
+   Industries We Work With — Place "Find your industry" button on right side
+   ========================================================================== */
+.reference-homepage .home-site #industries.nh-industries .nh-section-heading,
+.home-site #industries.nh-industries .nh-section-heading {
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: stretch !important;
+  gap: 14px !important;
+  width: 100% !important;
+  max-width: 100% !important;
+}
+
+.reference-homepage .home-site #industries.nh-industries .nh-section-heading > .nh-section-aside,
+.home-site #industries.nh-industries .nh-section-heading > .nh-section-aside {
+  display: flex !important;
+  flex-direction: row !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+  gap: 24px !important;
+  width: 100% !important;
+  max-width: 100% !important;
+  margin: 6px 0 0 !important;
+}
+
+.reference-homepage .home-site #industries.nh-industries .nh-section-aside > p,
+.home-site #industries.nh-industries .nh-section-aside > p {
+  flex: 1 1 auto !important;
+  max-width: 64ch !important;
+  margin: 0 !important;
+}
+
+.reference-homepage .home-site #industries.nh-industries .nh-section-aside > a.nh-link,
+.home-site #industries.nh-industries .nh-section-aside > a.nh-link {
+  position: relative !important;
+  z-index: 5 !important;
+  pointer-events: auto !important;
+  margin: 0 0 0 auto !important;
+  flex-shrink: 0 !important;
+  white-space: nowrap !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  gap: 10px !important;
+  padding: 12px 22px !important;
+  cursor: pointer !important;
+}
+
+@layer public-button-style {
+  .natton-public-site .home-site #industries.nh-industries .nh-section-aside > a.nh-link {
+    border-radius: 10px !important;
+  }
+}
+
+@media (max-width: 680px) {
+  .reference-homepage .home-site #industries.nh-industries .nh-section-heading > .nh-section-aside,
+  .home-site #industries.nh-industries .nh-section-heading > .nh-section-aside {
+    flex-wrap: wrap !important;
+    align-items: flex-start !important;
+    gap: 16px !important;
+  }
+
+  .reference-homepage .home-site #industries.nh-industries .nh-section-aside > a.nh-link,
+  .home-site #industries.nh-industries .nh-section-aside > a.nh-link {
+    margin-left: 0 !important;
+  }
+}
+
+/* ==========================================================================
+   Footer Social Media Links — Reliable click targets & external link styling
+   ========================================================================== */
+.reference-homepage .nh-footer-social a,
+.home-site .nh-footer-social a {
+  position: relative !important;
+  z-index: 2 !important;
+  pointer-events: auto !important;
+  cursor: pointer !important;
+  transition: background-color 0.2s ease, border-color 0.2s ease, transform 0.2s ease;
+}
+
+.reference-homepage .nh-footer-social a:hover,
+.home-site .nh-footer-social a:hover {
+  transform: translateY(-2px);
+}
+
+.reference-homepage .nh-footer-social a > span,
+.home-site .nh-footer-social a > span {
+  pointer-events: none !important;
+}
+
+/* ==========================================================================
+   Navbar — Direct parent links (Services, Products, Solutions, Industries,
+   Resources), remove "View all ..." buttons, and remove submenu bullet dots
+   ========================================================================== */
+.reference-homepage .home-site .nh-nav-panel > .nh-nav-all,
+.home-site .nh-nav-panel > .nh-nav-all,
+.reference-homepage .home-site .nh-nav-swatch,
+.home-site .nh-nav-swatch,
+.reference-homepage .home-site .nh-nav-resource-copy > small,
+.home-site .nh-nav-resource-copy > small {
+  display: none !important;
+}
+
+.reference-homepage .home-site .nh-nav-group > summary > a.nh-nav-parent-link,
+.home-site .nh-nav-group > summary > a.nh-nav-parent-link {
+  color: inherit !important;
+  text-decoration: none !important;
+  font: inherit !important;
+  line-height: inherit !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  background: transparent !important;
+  border: 0 !important;
+  padding: 0 !important;
+  margin: 0 !important;
+  min-height: 0 !important;
+  cursor: pointer !important;
+}
+
+.reference-homepage .home-site .nh-nav-group > summary > a.nh-nav-parent-link:hover,
+.home-site .nh-nav-group > summary > a.nh-nav-parent-link:hover {
+  color: var(--nd-link) !important;
+}
+
+.reference-homepage .home-site .nh-nav-group > summary > .nh-nav-caret,
+.home-site .nh-nav-group > summary > .nh-nav-caret {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform 0.2s ease;
+}
+
+.reference-homepage .home-site .nh-nav-group[open] > summary > .nh-nav-caret,
+.home-site .nh-nav-group[open] > summary > .nh-nav-caret {
+  transform: rotate(180deg);
+}
+
+/* Prevent hover gap between desktop nav trigger and dropdown panel */
+@media (min-width: 861px) {
+  .reference-homepage .home-site .nh-nav-group > .nh-nav-panel,
+  .home-site .nh-nav-group > .nh-nav-panel {
+    top: 100% !important;
+  }
+}
+
+/* Comfortable mobile tap target for chevron while keeping text link direct */
+.reference-homepage .home-site .nh-mobile-menu > nav > .nh-nav-group > summary > .nh-nav-caret,
+.home-site .nh-mobile-menu > nav > .nh-nav-group > summary > .nh-nav-caret {
+  padding: 6px 8px;
+  margin: -6px -8px -6px auto;
+}
+
+/* ==========================================================================
+   Solutions Subpage Heroes — Full-bleed homepage-style visual banner
+   (replaces embedded videos on GrowthOS, BusinessOS, AgenticOS, AI Marketing)
+   ========================================================================== */
+.reference-public .home-site .page-shell.solution-refresh .sx-image-hero .sx-image-stage,
+.home-site .page-shell.solution-refresh .sx-image-hero .sx-image-stage {
+  position: relative !important;
+  display: flex !important;
+  align-items: center !important;
+  min-height: clamp(480px, 68vh, 660px) !important;
+  overflow: hidden !important;
+  isolation: isolate !important;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.reference-public .home-site .page-shell.solution-refresh .sx-image-hero .sx-solution-hero-media,
+.home-site .page-shell.solution-refresh .sx-image-hero .sx-solution-hero-media {
+  position: absolute !important;
+  inset: 0 !important;
+  width: 100% !important;
+  height: 100% !important;
+  z-index: 0 !important;
+  overflow: hidden !important;
+}
+
+.reference-public .home-site .page-shell.solution-refresh .sx-image-hero .sx-solution-hero-media::after,
+.home-site .page-shell.solution-refresh .sx-image-hero .sx-solution-hero-media::after {
+  content: "" !important;
+  position: absolute !important;
+  inset: 0 !important;
+  z-index: 1 !important;
+  background: linear-gradient(
+    90deg,
+    rgba(6, 20, 48, 0.94) 0%,
+    rgba(6, 20, 48, 0.85) 38%,
+    rgba(6, 20, 48, 0.46) 66%,
+    rgba(6, 20, 48, 0.14) 100%
+  ) !important;
+}
+
+.reference-public .home-site .page-shell.solution-refresh .sx-image-hero .sx-solution-hero-image,
+.home-site .page-shell.solution-refresh .sx-image-hero .sx-solution-hero-image {
+  width: 100% !important;
+  height: 100% !important;
+  object-fit: cover !important;
+  object-position: right center !important;
+  display: block !important;
+}
+
+.reference-public .home-site .page-shell.solution-refresh .sx-image-hero .sx-film-copy-shell,
+.home-site .page-shell.solution-refresh .sx-image-hero .sx-film-copy-shell {
+  position: relative !important;
+  z-index: 3 !important;
+  pointer-events: auto !important;
+  padding-block: clamp(44px, 5.5vw, 76px) !important;
+}
+
+.reference-public .home-site .page-shell.solution-refresh .sx-image-hero .sx-hero-copy,
+.home-site .page-shell.solution-refresh .sx-image-hero .sx-hero-copy {
+  max-width: 620px !important;
+  text-align: left !important;
+}
+
+.reference-public .home-site .page-shell.solution-refresh .sx-image-hero .sx-hero-copy h1,
+.home-site .page-shell.solution-refresh .sx-image-hero .sx-hero-copy h1 {
+  color: #ffffff !important;
+  font-size: clamp(2rem, 3.8vw, 3.35rem) !important;
+  line-height: 1.1 !important;
+  letter-spacing: -0.025em !important;
+  text-align: left !important;
+  margin: 0 0 20px 0 !important;
+}
+
+.reference-public .home-site .page-shell.solution-refresh .sx-image-hero .sx-hero-copy .hero-h1-label,
+.home-site .page-shell.solution-refresh .sx-image-hero .sx-hero-copy .hero-h1-label {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: flex-start !important;
+  width: fit-content !important;
+  padding: 6px 14px !important;
+  margin: 0 0 18px 0 !important;
+  border-radius: 999px !important;
+  background: #ffffff !important;
+  color: var(--nd-button-background, #146577) !important;
+  font-size: 11px !important;
+  font-weight: 700 !important;
+  letter-spacing: 0.08em !important;
+  text-align: left !important;
+}
+
+.reference-public .home-site .page-shell.solution-refresh .sx-image-hero .sx-hero-bottom,
+.home-site .page-shell.solution-refresh .sx-image-hero .sx-hero-bottom {
+  display: flex !important;
+  flex-direction: column !important;
+  gap: 24px !important;
+}
+
+.reference-public .home-site .page-shell.solution-refresh .sx-image-hero .hero-description,
+.home-site .page-shell.solution-refresh .sx-image-hero .hero-description {
+  color: rgba(255, 255, 255, 0.88) !important;
+  max-width: 56ch !important;
+  margin: 0 !important;
+}
+
+.reference-public .home-site .page-shell.solution-refresh .sx-image-hero .hero-cues,
+.home-site .page-shell.solution-refresh .sx-image-hero .hero-cues {
+  color: rgba(255, 255, 255, 0.9) !important;
+}
+
+.reference-public .home-site .page-shell.solution-refresh .sx-image-hero .hero-cues li,
+.home-site .page-shell.solution-refresh .sx-image-hero .hero-cues li {
+  color: rgba(255, 255, 255, 0.9) !important;
+}
+
+@media (max-width: 760px) {
+  .reference-public .home-site .page-shell.solution-refresh .sx-image-hero .sx-image-stage,
+  .home-site .page-shell.solution-refresh .sx-image-hero .sx-image-stage {
+    min-height: 440px !important;
+  }
+
+  .reference-public .home-site .page-shell.solution-refresh .sx-image-hero .sx-solution-hero-media::after,
+  .home-site .page-shell.solution-refresh .sx-image-hero .sx-solution-hero-media::after {
+    background: linear-gradient(
+      180deg,
+      rgba(6, 20, 48, 0.82) 0%,
+      rgba(6, 20, 48, 0.9) 65%,
+      rgba(6, 20, 48, 0.95) 100%
+    ) !important;
+  }
+}
+
+/* ==========================================================================
+   Unified H1 Title Alignment Across All Pages
+   Overrides conflicting global center/auto-margin H1 rules so every page's H1
+   aligns cleanly flush-left with its eyebrow, description, and CTAs.
+   ========================================================================== */
+:where(.reference-homepage) .home-site .page-shell h1,
+.reference-homepage .home-site .page-shell h1,
+.reference-public .home-site .page-shell h1,
+.home-site .page-shell h1,
+.natton-public-site .site-main h1,
+.natton-public-site .home-site .hero-container h1,
+.home-site .resource-site .resource-hero h1,
+.home-site .natton-solutions h1,
+.home-site .service-page h1,
+.home-site .ng-hero h1 {
+  text-align: left !important;
+  margin-left: 0 !important;
+  margin-right: 0 !important;
+  text-wrap: pretty !important;
+  letter-spacing: -0.028em !important;
+}
+
+/* Stack eyebrow/pill labels inside H1 cleanly above the heading text */
+.home-site h1 > .hero-h1-label,
+.home-site h1 > .ex-eyebrow,
+.home-site h1 > .crm-eyebrow,
+.home-site h1 > .eyebrow,
+.page-shell h1 > .hero-h1-label,
+.page-shell h1 > .ex-eyebrow,
+.page-shell h1 > .crm-eyebrow,
+.page-shell h1 > .eyebrow {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: flex-start !important;
+  width: fit-content !important;
+  max-width: 100% !important;
+  text-align: left !important;
+  margin-left: 0 !important;
+  margin-right: 0 !important;
+  margin-top: 0 !important;
+  margin-bottom: 18px !important;
+  letter-spacing: 0.1em !important;
+}
+
+.reference-public .home-site .resource-site .resource-hero h1,
+.home-site .resource-site .resource-hero h1 {
+  margin: 20px 0 24px 0 !important;
+}
+
+.reference-public .home-site .page-shell .growth-hero .hero-h1-label,
+.home-site .page-shell .growth-hero .hero-h1-label {
+  justify-content: flex-start !important;
+  text-align: left !important;
+}
+
+.reference-homepage .home-site .hero-container .hero-title-hook,
+.home-site .hero-container .hero-title-hook {
+  margin-left: 0 !important;
+  margin-right: 0 !important;
+  text-align: left !important;
+}
+
+/* Preserve centered alignment only for standalone 404 / empty-state pages */
+.natton-public-site .max-w-xl.text-center > h1,
+.natton-public-site .service-detail.text-center > h1 {
+  text-align: center !important;
+  margin-inline: auto !important;
+}
+
+@media (max-width: 760px) {
+  .home-site .page-shell h1,
+  .natton-public-site .site-main h1 {
+    line-height: 1.14 !important;
+    overflow-wrap: break-word !important;
+  }
+
+  .home-site h1 > .hero-h1-label,
+  .home-site h1 > .ex-eyebrow,
+  .home-site h1 > .crm-eyebrow,
+  .home-site h1 > .eyebrow {
+    margin-bottom: 14px !important;
+  }
+}
+
+/* ==========================================================================
+   Remove "THE WORK, CONNECTED" marquee section across Solutions pages
+   ========================================================================== */
+.sx-marquee,
+section.sx-marquee {
+  display: none !important;
+}
+
+/* ==========================================================================
+   Services Subpages & Quiet Buttons — Proper symmetric padding & center-align
+   Fixes .button-quiet `padding-inline: 0` that pushed text to the left edge.
+   ========================================================================== */
+.reference-public .page-shell .button,
+.reference-public .page-shell .button-quiet,
+.reference-public .page-shell .hero-actions .button,
+.reference-public .page-shell .hero-actions .button-quiet,
+.reference-public .page-shell.service-page .button,
+.reference-public .page-shell.service-page .button-primary,
+.reference-public .page-shell.service-page .button-quiet,
+.reference-public .page-shell.service-page .hero-actions .button,
+.reference-public .page-shell.service-page .hero-actions .button-quiet,
+.reference-public .page-shell.service-page .service-closing-panel .button,
+.home-site .page-shell .button-quiet,
+.home-site .service-page .button,
+.home-site .service-page .button-primary,
+.home-site .service-page .button-quiet,
+.home-site .service-page .hero-actions .button,
+.home-site .service-page .hero-actions .button-quiet,
+.home-site .service-page .service-closing-panel .button {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  text-align: center !important;
+  gap: 12px !important;
+  padding: 14px 26px !important;
+  padding-inline: 26px !important;
+  min-height: 50px !important;
+  line-height: 1.3 !important;
+  box-sizing: border-box !important;
+  box-shadow: none !important;
+}
+
+.reference-public .page-shell.service-page .button > svg,
+.home-site .service-page .button > svg,
+.home-site .page-shell .button-quiet > svg {
+  flex-shrink: 0 !important;
+  margin: 0 !important;
+}
+
+@layer public-button-style {
+  .natton-public-site .page-shell .button-quiet,
+  .natton-public-site .page-shell .hero-actions .button-quiet,
+  .natton-public-site .service-page :is(.button, .button-primary, .button-quiet),
+  .natton-public-site .service-page .hero-actions :is(.button, .button-primary, .button-quiet),
+  .natton-public-site .service-page .service-closing-panel :is(.button, .button-primary, .button-quiet) {
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    text-align: center !important;
+    padding: 14px 26px !important;
+    padding-inline: 26px !important;
+    gap: 12px !important;
+    min-height: 50px !important;
+  }
+}
+
+@media (max-width: 680px) {
+  .reference-public .page-shell.service-page .hero-actions .button,
+  .home-site .service-page .hero-actions .button {
+    padding: 13px 20px !important;
+    padding-inline: 20px !important;
+  }
+}
+
+/* ==========================================================================
+   Services Pages — Light & Dark Mode Text Visibility Fix
+   Overrides @layer public-button-style's forced `color: #fff !important` and
+   `color: inherit !important` on card-like <button> elements (.wd-step-card
+   and .service-process-grid > li > button) inside the same cascade layer so
+   text is crisp and legible in both Light Mode and Dark Mode across all 12
+   Services subpages.
+   ========================================================================== */
+@layer public-button-style {
+  .natton-public-site .service-page .wd-step-card:not(:disabled),
+  .natton-public-site .service-page .wd-step-card:not(:disabled):hover,
+  .natton-public-site .service-page .wd-step-card:not(:disabled):focus-visible,
+  .natton-public-site .service-page .wd-step-card:not(:disabled)[aria-pressed="true"],
+  .natton-public-site .service-page .wd-step-card:not(:disabled)[aria-selected="true"],
+  .natton-public-site .service-page .wd-step-card:not(:disabled).is-selected,
+  .natton-public-site .service-page .service-process-grid > li > button:not(:disabled),
+  .natton-public-site .service-page .service-process-grid > li > button:not(:disabled):hover,
+  .natton-public-site .service-page .service-process-grid > li > button:not(:disabled):focus-visible,
+  .natton-public-site .service-page .service-process-grid > li > button:not(:disabled)[aria-pressed="true"],
+  .natton-public-site .service-page .service-process-grid > li > button:not(:disabled)[aria-selected="true"],
+  .natton-public-site .service-page .service-process-grid > li.stage-active > button:not(:disabled),
+  .natton-public-site .service-page .wd-step-list > li[data-wd-current="true"] > .wd-step-card:not(:disabled) {
+    background: var(--nd-surface) !important;
+    border: 1px solid var(--nd-divider) !important;
+    border-radius: 20px !important;
+    color: var(--nd-heading) !important;
+    text-align: left !important;
+  }
+
+  .natton-public-site .service-page .wd-step-card:not(:disabled):is(:hover, :focus-visible),
+  .natton-public-site .service-page .service-process-grid > li > button:not(:disabled):is(:hover, :focus-visible) {
+    border-color: var(--nd-action) !important;
+  }
+
+  .natton-public-site .service-page :is(.wd-step-card, .service-process-grid > li > button):not(:disabled) :is(svg, span, strong, small) {
+    color: inherit !important;
+  }
+
+  .natton-public-site .service-page :is(.wd-step-card, .service-process-grid > li > button):not(:disabled) :is(.service-step-top, .service-step-number, .wd-step-label) {
+    color: var(--nd-body) !important;
+  }
+
+  .natton-public-site .service-page :is(.wd-step-card, .service-process-grid > li > button):not(:disabled) :is(.service-step-copy, h3, .wd-step-copy, .wd-step-copy h3) {
+    color: var(--nd-heading) !important;
+  }
+
+  .natton-public-site .service-page :is(.wd-step-card, .service-process-grid > li > button):not(:disabled) .nd-process-art-caption {
+    color: var(--nd-body) !important;
+    background: var(--nd-surface) !important;
+    opacity: 1 !important;
+  }
+
+  .natton-public-site .service-page :is(.wd-step-card, .service-process-grid > li > button):not(:disabled) :is(.nd-review-cues, .nd-review-cues > span) {
+    color: var(--nd-heading) !important;
+  }
+
+  .natton-public-site .service-page :is(.wd-step-card, .service-process-grid > li > button):not(:disabled) .svc-art :is(span, small) {
+    color: var(--nd-body) !important;
+  }
+
+  .natton-public-site .service-page :is(.wd-step-card, .service-process-grid > li > button):not(:disabled) .svc-art :is(strong, b) {
+    color: var(--nd-heading) !important;
+  }
+
+  .natton-public-site .service-page :is(.wd-step-card, .service-process-grid > li > button):not(:disabled) .svc-art :is(.sv-ad, .sv-editorial-cover) :is(span, strong, small) {
+    color: #fffaf3 !important;
+  }
+}
+
+/* Unlayered Light & Dark Mode text-contrast safeguards across all Services pages
+   (covers <article class="wd-step-card"> on Website Development and all cards/sections) */
+.natton-public-site .reference-public .service-page .wd-step-card,
+.home-site .service-page .wd-step-card {
+  background: var(--nd-surface) !important;
+  border-color: var(--nd-divider) !important;
+  border-radius: 20px !important;
+  color: var(--nd-heading) !important;
+}
+
+.natton-public-site .reference-public .service-page .wd-step-card :is(.service-step-copy, h3, .wd-step-copy h3),
+.natton-public-site .reference-public .service-page .wd-step-list > li[data-wd-current="true"] .wd-step-card :is(.service-step-copy, h3, .wd-step-copy h3),
+.home-site .service-page .wd-step-card :is(.service-step-copy, h3, .wd-step-copy h3) {
+  color: var(--nd-heading) !important;
+}
+
+.natton-public-site .reference-public .service-page .wd-step-card :is(.service-step-top, .service-step-number, .wd-step-label, .nd-process-art-caption),
+.home-site .service-page .wd-step-card :is(.service-step-top, .service-step-number, .wd-step-label, .nd-process-art-caption) {
+  color: var(--nd-body) !important;
+}
+
+.natton-public-site .reference-public .service-page .wd-step-card :is(.nd-review-cues, .nd-review-cues > span),
+.home-site .service-page .wd-step-card :is(.nd-review-cues, .nd-review-cues > span) {
+  color: var(--nd-heading) !important;
+}
+
+.natton-public-site .reference-public .service-page .human-hero-copy h1,
+.natton-public-site .reference-public .service-page .service-section-title h2,
+.natton-public-site .reference-public .service-page :is(.service-glass-card, .wd-depth-card, .wd-fold-card, .wd-platform-card, .service-closing-panel) :is(h2, h3, h4),
+.natton-public-site .reference-public .service-page .service-faq-list details > summary {
+  color: var(--nd-heading) !important;
+}
+
+.natton-public-site .reference-public .service-page :is(.service-hero-description, .service-section-title > p, .service-glass-card p, .wd-depth-card p, .wd-fold-body p, .wd-platform-card p, .service-closing-panel p, .service-faq-list details > p) {
+  color: var(--nd-body) !important;
+}
+
+
+
+
+
+/* === HOW WE CAN HELP BOOK + SUBPAGE UNIFIED HERO === */
+.reference-homepage .nh-offering-book {
+  position: relative;
+  --nh-book-top: 105px;
+  --nh-book-height: 600px;
+  --nh-book-travel: 2100px;
+  color: var(--nd-heading);
+}
+.reference-homepage .nh-book-index {
+  display: none;
+}
+.reference-homepage .nh-book-volume {
+  display: grid;
+  gap: 28px;
+}
+.reference-homepage .nh-book-spread {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  border: 1px solid var(--nd-divider);
+  border-radius: 12px;
+  overflow: hidden;
+  background: var(--item-paper, var(--nd-surface));
+  color: var(--nd-heading);
+}
+.reference-homepage .nh-book-leaf {
+  min-width: 0;
+  padding: 30px;
+  background: var(--item-paper, var(--nd-surface));
+  display: flex;
+  flex-direction: column;
+}
+.reference-homepage .nh-book-leaf--left {
+  gap: 20px;
+}
+.reference-homepage .nh-book-eyebrow {
+  margin: 0 0 12px !important;
+  font-size: 11px !important;
+  line-height: 1.6 !important;
+  letter-spacing: 0.08em;
+  font-weight: 650;
+  color: var(--nd-body);
+  max-width: none !important;
+}
+.reference-homepage .nh-book-spread h3 {
+  margin: 0 0 14px !important;
+  font-size: clamp(30px, 2.7vw, 39px) !important;
+  line-height: 1.12 !important;
+  letter-spacing: -0.035em;
+  font-weight: 650 !important;
+  color: var(--nd-heading);
+}
+.reference-homepage .nh-book-description {
+  margin: 0 !important;
+  max-width: none !important;
+  font-size: 16px !important;
+  line-height: 1.6 !important;
+  text-align: left;
+  color: var(--nd-body);
+}
+.reference-homepage .nh-book-image {
+  margin: 0;
+  min-height: 200px;
+  flex: 1;
+  position: relative;
+  overflow: hidden;
+  border-radius: 4px;
+  background: var(--item-tint, var(--nd-inset));
+}
+.reference-homepage .nh-book-image img {
+  display: block;
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 65% center;
+}
+.reference-homepage .nh-book-leaf--right h4 {
+  font-size: 24px;
+  line-height: 1.2;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  color: var(--nd-heading);
+  margin: 0 0 20px;
+}
+.reference-homepage .nh-book-options {
+  list-style: none;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0 18px;
+  padding: 0;
+  margin: 0 0 20px;
+}
+.reference-homepage .nh-book-options li {
+  min-width: 0;
+  border-top: 1px solid var(--nd-divider);
+}
+.reference-homepage .nh-book-options a {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  min-height: 46px;
+  padding: 9px 0;
+  color: var(--nd-heading);
+  font-size: 14px;
+  line-height: 1.45;
+  text-decoration: none;
+}
+.reference-homepage .nh-book-options a svg {
+  flex-shrink: 0;
+  color: var(--nd-link);
+}
+.reference-homepage .nh-book-options a:hover {
+  color: var(--nd-heading);
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.reference-homepage .nh-book-leaf footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-top: auto;
+  padding-top: 18px;
+  border-top: 1px solid var(--nd-divider);
+}
+.reference-homepage .nh-book-destination {
+  display: inline-flex;
+  gap: 12px;
+  align-items: center;
+  min-height: 44px;
+  font-size: 15px;
+  line-height: 1.4;
+  font-weight: 650;
+  color: var(--nd-heading);
+  text-decoration: none;
+}
+.reference-homepage .nh-book-folio {
+  font-size: 11px;
+  letter-spacing: 0.08em;
+  color: var(--nd-heading);
+  white-space: nowrap;
+}
+.reference-homepage .nh-offering-book :focus-visible {
+  outline: 3px solid var(--nd-focus);
+  outline-offset: 4px;
+  border-radius: 3px;
+}
+.reference-homepage .nh-book-announcement {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+.reference-homepage .nh-offering-book[data-mode="book"] {
+  height: calc(var(--nh-book-travel) + var(--nh-book-height) + 58px);
+}
+.reference-homepage .nh-offering-book[data-mode="book"] .nh-book-sticky {
+  position: sticky;
+  top: var(--nh-book-top);
+}
+.reference-homepage .nh-offering-book[data-mode="book"] .nh-book-index {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 14px;
+  position: relative;
+  z-index: 10;
+}
+.reference-homepage .nh-book-index button {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  min-height: 44px;
+  padding: 8px 12px;
+  border: 1px solid var(--nd-control-border, var(--nd-divider));
+  border-radius: 5px;
+  background: var(--nd-surface);
+  color: var(--nd-heading);
+  font-size: 13px;
+  line-height: 1.4;
+  cursor: pointer;
+}
+.reference-homepage .nh-book-index button > span {
+  font-size: 10px;
+  opacity: 0.78;
+}
+.reference-homepage .nh-book-index button[aria-pressed="true"] {
+  background: var(--nd-action);
+  color: var(--nd-action-text);
+  border-color: var(--nd-action);
+  box-shadow: inset 0 -3px 0 var(--nd-violet);
+}
+.reference-homepage .nh-offering-book[data-mode="book"] .nh-book-volume {
+  height: var(--nh-book-height);
+  display: block;
+  position: relative;
+  perspective: 8000px;
+  transform-style: preserve-3d;
+  background: var(--nd-surface);
+  border-radius: 3px;
+  box-shadow:
+    0 18px 30px color-mix(in srgb, var(--nd-shadow) 14.5%, transparent),
+    0 2px 3px color-mix(in srgb, var(--nd-shadow) 14.1%, transparent);
+}
+.reference-homepage .nh-offering-book[data-mode="book"] .nh-book-volume::before {
+  content: "";
+  position: absolute;
+  top: 5px;
+  right: -6px;
+  bottom: -8px;
+  left: 6px;
+  background: repeating-linear-gradient(var(--nd-surface) 0 1px, var(--nd-surface) 1px 3px);
+  border: 1px solid var(--nd-divider);
+  transform: translateZ(-2px);
+  border-radius: 3px;
+  pointer-events: none;
+}
+.reference-homepage .nh-offering-book[data-mode="book"] .nh-book-volume::after {
+  content: "";
+  position: absolute;
+  left: calc(50% - 8px);
+  top: 0;
+  bottom: 0;
+  width: 16px;
+  background: linear-gradient(
+    90deg,
+    color-mix(in srgb, var(--nd-surface) 0%, transparent),
+    color-mix(in srgb, var(--nd-surface) 14.5%, transparent) 42%,
+    color-mix(in srgb, var(--nd-surface) 31.4%, transparent) 50%,
+    color-mix(in srgb, var(--nd-surface) 7.1%, transparent) 60%,
+    color-mix(in srgb, var(--nd-surface) 0%, transparent)
+  );
+  z-index: 8;
+  pointer-events: none;
+}
+.reference-homepage .nh-offering-book[data-mode="book"] .nh-book-spread {
+  display: contents;
+}
+.reference-homepage .nh-offering-book[data-mode="book"] .nh-book-leaf {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 50%;
+  padding: 26px 30px;
+  border: 1px solid var(--nd-divider);
+  backface-visibility: hidden;
+  transition: none;
+}
+.reference-homepage .nh-offering-book[data-mode="book"] .nh-book-leaf--left {
+  left: 0;
+  transform-origin: 100% 50%;
+  background: linear-gradient(90deg, var(--item-paper, var(--nd-surface)) 92%, var(--nd-surface));
+  border-radius: 3px 0 0 3px;
+}
+.reference-homepage .nh-offering-book[data-mode="book"] .nh-book-leaf--right {
+  left: 50%;
+  transform-origin: 0 50%;
+  background: linear-gradient(90deg, var(--nd-surface), var(--item-paper, var(--nd-surface)) 8%);
+  border-radius: 0 3px 3px 0;
+}
+.reference-homepage .nh-offering-book[data-mode="book"] .nh-book-image {
+  min-height: 140px;
+}
+@media (min-width: 1100px) and (max-height: 800px) {
+  .reference-homepage .nh-offering-book[data-mode="book"] .nh-book-leaf {
+    padding: 22px 26px;
+  }
+  .reference-homepage .nh-offering-book[data-mode="book"] .nh-book-spread h3 {
+    font-size: 32px !important;
+  }
+  .reference-homepage .nh-offering-book[data-mode="book"] .nh-book-description {
+    font-size: 15px !important;
+    line-height: 1.55 !important;
+  }
+  .reference-homepage .nh-offering-book[data-mode="book"] .nh-book-options a {
+    min-height: 42px;
+    font-size: 13px;
+    padding-block: 8px;
+  }
+  .reference-homepage .nh-offering-book[data-mode="book"] .nh-book-leaf--right h4 {
+    font-size: 22px;
+    margin-bottom: 16px;
+  }
+  .reference-homepage .nh-offering-book[data-mode="book"] .nh-book-options {
+    margin-bottom: 14px;
+  }
+}
+@media (max-width: 760px) {
+  .reference-homepage .nh-book-spread {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+  .reference-homepage .nh-book-leaf {
+    padding: 24px;
+  }
+  .reference-homepage .nh-book-leaf--left {
+    padding-bottom: 0;
+    gap: 22px;
+  }
+  .reference-homepage .nh-book-spread h3 {
+    font-size: 30px !important;
+  }
+  .reference-homepage .nh-book-image {
+    flex: none;
+    height: 210px;
+  }
+  .reference-homepage .nh-book-options {
+    grid-template-columns: 1fr;
+  }
+  .reference-homepage .nh-book-description {
+    font-size: 15px !important;
+  }
+}
+@media (max-width: 360px) {
+  .reference-homepage .nh-book-leaf {
+    padding-inline: 18px;
+  }
+  .reference-homepage .nh-book-spread h3 {
+    font-size: 27px !important;
+  }
+  .reference-homepage .nh-book-image {
+    height: 180px;
+  }
+}
+
+/* Marquee viewport & links cleanly work on ALL subpages wrapped in .home-site */
+.home-site .nh-top-offering-bar .nh-offering-marquee {
+  width: 100%;
+  overflow: hidden;
+}
+.home-site .nh-top-offering-bar .nh-offering-viewport {
+  position: relative;
+  display: flex !important;
+  overflow-x: hidden !important;
+  width: 100%;
+  scrollbar-width: none;
+}
+
+/* Unified Sub-page Home-style Hero Safeguards (Light + Dark mode parity) */
+.reference-public .home-site .hero-container.nh-growth-hero.nh-subpage-hero {
+  background: #061430 !important;
+}
+.reference-public .home-site .hero-container.nh-growth-hero.nh-subpage-hero .nh-hero-breadcrumb {
+  display: flex !important;
+  flex-wrap: wrap !important;
+  align-items: center !important;
+  gap: 8px !important;
+  margin: 0 0 18px 0 !important;
+  padding: 0 !important;
+  font-size: 12px !important;
+  font-weight: 600 !important;
+  letter-spacing: 0.04em !important;
+  color: rgba(255, 255, 255, 0.78) !important;
+  background: transparent !important;
+}
+.reference-public .home-site .hero-container.nh-growth-hero.nh-subpage-hero .nh-hero-breadcrumb a {
+  color: rgba(255, 255, 255, 0.85) !important;
+  text-decoration: none !important;
+}
+.reference-public .home-site .hero-container.nh-growth-hero.nh-subpage-hero .nh-hero-breadcrumb a:hover {
+  color: #ffffff !important;
+  text-decoration: underline !important;
+  text-underline-offset: 4px;
+}
+.reference-public .home-site .hero-container.nh-growth-hero.nh-subpage-hero .nh-hero-breadcrumb span[aria-current="page"] {
+  color: #ffffff !important;
+}
+.reference-public .home-site .hero-container.nh-growth-hero.nh-subpage-hero .hero-subtitle,
+.reference-public .home-site .hero-container.nh-growth-hero.nh-subpage-hero .hero-subtitle span {
+  color: #ffffff !important;
+}
+.reference-public .home-site .hero-container.nh-growth-hero.nh-subpage-hero .hero-subtitle .hero-highlight {
+  color: #93e4f2 !important;
+}
+.reference-public .home-site .hero-container.nh-growth-hero.nh-subpage-hero .hero-description {
+  color: rgba(255, 255, 255, 0.9) !important;
+}
+.reference-public .home-site .hero-container.nh-growth-hero.nh-subpage-hero .nh-hero-cues {
+  display: flex !important;
+  flex-wrap: wrap !important;
+  gap: 10px 22px !important;
+  list-style: none !important;
+  margin: 22px 0 0 0 !important;
+  padding: 0 !important;
+  color: rgba(255, 255, 255, 0.9) !important;
+  font-size: 0.88rem !important;
+  font-weight: 500 !important;
+}
+.reference-public .home-site .hero-container.nh-growth-hero.nh-subpage-hero .nh-hero-cues li {
+  display: inline-flex !important;
+  align-items: center !important;
+  gap: 7px !important;
+  color: rgba(255, 255, 255, 0.92) !important;
+}
+.reference-public .home-site .hero-container.nh-growth-hero.nh-subpage-hero .nh-hero-cues li span {
+  color: #7ee3f0 !important;
+  font-weight: 700;
+}
+.reference-public .home-site .hero-container.nh-growth-hero.nh-subpage-hero .resource-article-byline {
+  margin: 18px 0 0 0 !important;
+  color: rgba(255, 255, 255, 0.82) !important;
+  font-size: 0.9rem !important;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.reference-public .home-site .page-shell .pb-product-directory {
+  padding-top: clamp(32px, 4.5vw, 56px);
+}
+.reference-public .home-site .page-shell .directory-main.container {
+  padding-top: clamp(32px, 4.5vw, 56px);
+}

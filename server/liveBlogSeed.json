@@ -1,0 +1,74 @@
+[
+  {
+    "id": "358cf89a-685b-4ff3-9ca6-711e72ac3803",
+    "title": "Five fields that make a customer follow-up easier to own",
+    "slug": "crm-follow-up-fields",
+    "body": {
+      "body": "## Design the record around the next conversation\n\nA contact name and a phone number tell you who the customer is. They do not explain why the customer contacted you or what your team agreed to do. Start with the information someone needs to continue the conversation without asking the customer to repeat everything.\n\n## Make these five items visible\n\nFor an illustrative enquiry about office furniture, ‘follow up’ is too vague. ‘Priya to share the approved chair specifications by Thursday’ gives the next person a clearer task. The date and commitment must come from the actual conversation.\n\n| Field | What it should explain |\n| --- | --- |\n| Customer and source | Which record and conversation this request belongs to |\n| Requirement | The customer’s actual need, with relevant context |\n| Owner | The person responsible for the next step |\n| Next action | A specific task that someone can complete |\n| Due date or review point | When the task should happen or be checked |\n\n## Use status to explain progress\n\nA stage such as ‘qualified’ should mean something your team can describe. Agree what information is required to enter the stage and what action moves the enquiry forward. Keep appointment requests and support cases distinct where their owners and next steps differ.\n\nIf an automation assigns the owner or prepares a reminder, test what happens when the owner is unavailable or a required field is missing. An exception should reach a person instead of disappearing into an activity log.\n\n## Review the open work together\n\nBegin with the record your team can maintain consistently. Add fields when they support a real decision, handover or reporting need. A larger database is not automatically a clearer working process.\n\n- Which requests do not have an owner?\n- Which next actions are overdue or unclear?\n- Which records lack enough context for a useful reply?\n- Which status changes need correction?\n\n[Explore the next step](/products/business-os/)",
+      "tags": "",
+      "author": "Natton Digital",
+      "summary": "A record becomes useful when it explains the request, the responsible person and the next action.",
+      "alt_text": "Five fields that make a customer follow-up easier to own — illustrative working scene",
+      "category": "CRM & Customer Operations",
+      "canonical": "https://nattondigital.com/blog/crm-follow-up-fields/",
+      "hero_image": "https://nattondigital.com/media/homepage/crm-team-1280.webp",
+      "meta_title": "Five fields that make a customer follow-up easier to own | Natton Digital",
+      "meta_description": "A record becomes useful when it explains the request, the responsible person and the next action."
+    },
+    "updated_at": "2026-11-07T11:12:53.339523+00:00"
+  },
+  {
+    "id": "559e8af3-1c1d-47fe-8485-793bcbab05de",
+    "title": "SEO, AEO and GEO: what should your business do first?",
+    "slug": "seo-aeo-geo-first-steps",
+    "body": {
+      "body": "## Keep the customer’s question in view\n\nA customer comparing two suppliers needs to understand what each supplier does, whether the offer fits and how to ask a useful question. A page full of broad claims about innovation gives that customer little help.\n\nChoose one service page. Write down the questions your sales or support team actually receives. Identify which answers the page already provides and which require information from someone inside the business.\n\n## Understand the terminology\n\nSEO concerns search visibility. AEO and GEO are commonly used for work focused on answers and generative search experiences. Google’s guidance treats optimisation for its generative features as part of the broader search experience, rather than a separate route around its search systems.\n\nFor Google Search, there is no special AI schema or required llms.txt file that secures inclusion. Useful, distinctive content and sound search foundations remain relevant. No page update can promise a citation or placement in an AI answer.\n\n[Source: Google Search Central](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide)\n\n## Build an evidence-led page brief\n\nHave the person who owns the service review the answers. Do not invent certifications, customer outcomes or delivery promises to make the page appear more persuasive.\n\n| Customer question | Business evidence to collect | Page material |\n| --- | --- | --- |\n| Does this fit my situation? | Approved scope and exclusions | A clear explanation of who the service helps |\n| How does the work happen? | Real delivery stages and responsibilities | A process with useful outputs |\n| What do I need to provide? | Access, information and approval requirements | A practical preparation checklist |\n| What happens next? | A real enquiry route and response owner | A visible, usable call to action |\n\n## Check the technical foundations and the journey\n\nReview the page title, main topic, metadata, language, internal links and any indexing instructions. Check the live page on a phone and follow its enquiry route. An accurate answer is less useful if the contact button leads to a missing page.\n\nUse the on-page HTML review to identify evidence worth inspecting, and Google PageSpeed for its performance diagnostics. Neither result is a forecast of rankings, leads or AI citations. Review actual search and enquiry information over time, with the changes and measurement limits recorded.\n\n[Explore the next step](/services/aeo-ai-search/)",
+      "tags": "",
+      "author": "Natton Digital",
+      "summary": "Start with the page, the customer’s question and the evidence behind your answer. Avoid treating AI visibility as a guaranteed placement.",
+      "alt_text": "SEO, AEO and GEO: what should your business do first? — illustrative working scene",
+      "category": "Search & Content",
+      "canonical": "https://nattondigital.com/blog/seo-aeo-geo-first-steps/",
+      "hero_image": "https://nattondigital.com/media/services/seo-services-photo.webp",
+      "meta_title": "SEO, AEO and GEO: what should your business do first? | Natton Digital",
+      "meta_description": "Start with the page, the customer’s question and the evidence behind your answer. Avoid treating AI visibility as a guaranteed placement."
+    },
+    "updated_at": "2026-11-07T11:12:53.339523+00:00"
+  },
+  {
+    "id": "6fda76ba-d4a8-49fc-8ca2-49c155128164",
+    "title": "Measure automation with time recovered and work completed",
+    "slug": "measure-automation-value",
+    "body": {
+      "body": "## Record the baseline before changing the work\n\nChoose a repeatable task and observe how it is handled today. Record the number of cases, the time spent, the people involved and the corrections needed. Separate waiting time from active work so the comparison answers a clear question.\n\nA statement such as ‘we automated half the work’ does not tell you how much effort remains. Some cases still need manual handling, and automated outputs may require review.\n\n## Include the review time\n\nConsider an illustrative team with 100 eligible task hours per month. A proposed workflow covers 50% of those hours. If review consumes 20% of the covered hours, it recovers 40 hours: 50 covered hours minus 10 review hours.\n\nAt an entered labour value of ₹500 per hour, those recovered hours are worth ₹20,000 in the model. With ₹3,000 of monthly operating costs, the modelled monthly net benefit is ₹17,000. These are example assumptions, not a client result.\n\n| Input or calculation | Illustrative value |\n| --- | --- |\n| Eligible task hours | 100 hours / month |\n| Covered hours | 100 × 50% = 50 |\n| Review hours | 50 × 20% = 10 |\n| Recovered hours | 50 − 10 = 40 |\n| Time value less operating costs | 40 × ₹500 − ₹3,000 = ₹17,000 |\n\n## Do not confuse capacity with cash\n\nRecovered time is useful capacity. It becomes a cash saving only if actual costs fall. If the team uses the time to serve more customers, measure that additional work separately. Avoid adding both the same staff-time value and the full value of new sales without checking for double counting.\n\nInclude setup, software, model usage, maintenance and exception handling where they apply. Keep the assumptions visible so another team member can challenge them.\n\n## Compare the model with a pilot\n\nUse the calculators to organise the question. Use observed work to decide whether the proposed workflow deserves a wider rollout.\n\n- Sample completed work for accuracy and completeness.\n- Record manual fallbacks and the time spent resolving them.\n- Compare review effort with the assumption used in the calculator.\n- Review recurring costs and whether recovered capacity was actually used.\n\n[Explore the next step](/roi-calculator/)",
+      "tags": "",
+      "author": "Natton Digital",
+      "summary": "A small worked example shows why task coverage, review effort and operating costs belong in the same calculation.",
+      "alt_text": "Measure automation with time recovered and work completed — illustrative working scene",
+      "category": "Operations & Measurement",
+      "canonical": "https://nattondigital.com/blog/measure-automation-value/",
+      "hero_image": "https://nattondigital.com/media/solutions/agentic-os-1440.webp",
+      "meta_title": "Measure automation with time recovered and work completed | Natton Digital",
+      "meta_description": "A small worked example shows why task coverage, review effort and operating costs belong in the same calculation."
+    },
+    "updated_at": "2026-11-07T11:12:53.339523+00:00"
+  },
+  {
+    "id": "e39ffdeb-63d2-480d-8ec6-37efe6262d74",
+    "title": "Where should AI enter your enquiry workflow?",
+    "slug": "ai-enquiry-workflow",
+    "body": {
+      "body": "## Begin with the handover that fails\n\nA customer asks for a quotation on WhatsApp. Someone copies the message into a spreadsheet, someone else replies by email, and nobody records who will follow up. Adding an AI reply to this process leaves the ownership problem in place.\n\nBefore introducing an agent, write down the source of the enquiry, the customer record it should match, the person responsible and the next action. Use a real example from your team, with personal details removed, to test the proposed journey.\n\n## Separate preparation from commitment\n\nA useful first scope might allow AI to summarise the request, retrieve approved product information and prepare a reply. The sales owner checks the requirement and approves the response. Prices, delivery commitments and unusual requests remain with the responsible person.\n\n| Step | Working output | Owner |\n| --- | --- | --- |\n| Capture | Enquiry linked to a customer record | Intake workflow |\n| Prepare | Summary and reply draft using approved information | Scoped agent |\n| Review | Corrected and approved response | Named sales owner |\n| Follow up | Next task and due date recorded | Sales team |\n\n## Give exceptions somewhere to go\n\nTest an incomplete request, a duplicate contact, a missing document and a disconnected CRM. Each case needs a visible outcome. A workflow that cannot complete the task should preserve the useful context and route the exception to a person.\n\nNatChat can be considered for WhatsApp conversations and NatiVox for an appropriate voice workflow. Their role follows the agreed channel, account access and process; a product name alone does not define the implementation.\n\n## Review a small pilot before expanding\n\nBegin with one bounded workflow. Expand when the team can explain the result, handle the exceptions and maintain the information the agent uses.\n\n- Check whether the summary preserves the customer’s actual request.\n- Count drafts that need material correction, not just messages produced.\n- Review owner assignment, outstanding tasks and missed handovers.\n- Compare completion time and review effort with the current process.\n\n[Explore the next step](/products/agentic-os/)",
+      "tags": "",
+      "author": "Natton Digital",
+      "summary": "Use a sales enquiry to separate useful AI assistance from the actions a person should own.",
+      "alt_text": "Where should AI enter your enquiry workflow? — illustrative working scene",
+      "category": "AI & Automation",
+      "canonical": "https://nattondigital.com/blog/ai-enquiry-workflow/",
+      "hero_image": "https://nattondigital.com/media/solutions/business-os-1440.webp",
+      "meta_title": "Where should AI enter your enquiry workflow? | Natton Digital",
+      "meta_description": "Use a sales enquiry to separate useful AI assistance from the actions a person should own."
+    },
+    "updated_at": "2026-11-07T11:12:53.339523+00:00"
+  }
+]

@@ -1,0 +1,6 @@
+{
+  "name": "Natton Digital",
+  "description": "Digital Marketing & AI Automation in Hubli | Natton Digital — full website with images, backend APIs, Free Growth Tools, and Admin Console.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
